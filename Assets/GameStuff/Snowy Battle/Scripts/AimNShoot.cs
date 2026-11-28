@@ -4,13 +4,18 @@ using UnityEngine.InputSystem;
 
 public class AimNShoot : MonoBehaviour
 {
+    [Header("References")] // I like this thing.
     [SerializeField] private GameObject cannon;
+    [SerializeField] private GameObject snowball;
+    [SerializeField] private Transform snowballSP; // Snowball spawn point // Used to determine where the snowball spawns.
 
-    [SerializeField] private GameObject snowBall;
+    private GameObject snowballInst; // Good practive to create another GameObject to manipulate snowball instance.
 
     private Vector2 worldPosition;
     private Vector2 direction;
     private float angle;
+
+
 
     void Update()
     {
@@ -20,6 +25,8 @@ public class AimNShoot : MonoBehaviour
 
 
     }
+
+
 
     private void HandleCannonHandle()
     {
@@ -52,6 +59,7 @@ public class AimNShoot : MonoBehaviour
         {
             Debug.Log("fire!");
             // Implement shooting logic here.
+            snowballInst = Instantiate(snowball, snowballSP.position, cannon.transform.rotation); // Instantiate the snowball at the spawn point with the cannon's rotation.
         }
     }
 }
