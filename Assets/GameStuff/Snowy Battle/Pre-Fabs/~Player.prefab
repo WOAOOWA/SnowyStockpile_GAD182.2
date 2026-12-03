@@ -46,9 +46,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cannon: {fileID: 3553121746743522866}
-  snowball: {fileID: 0}
-  snowballSP: {fileID: 0}
-  snowBall: {fileID: 0}
+  snowball: {fileID: 935140026012763160, guid: d4218f57ec18d9e42bf13e9a73c91b6d, type: 3}
+  snowballSP: {fileID: 5041129566729199566}
 --- !u!1 &3553121746743522866
 GameObject:
   m_ObjectHideFlags: 0
