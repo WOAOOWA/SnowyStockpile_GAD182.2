@@ -6,10 +6,10 @@ public class TimeScript : MonoBehaviour
 {
     [SerializeField] KiwiBehaviour kiwiBehaviour;
     [SerializeField] TextMeshProUGUI scoreUI;
-    [SerializeField] TextMeshProUGUI RestartUI;
+    [SerializeField] public TextMeshProUGUI RestartUI;
 
     private int kiwiRun = 0;
-    private float scoreTimer = 0f;
+    public float scoreTimer = 0f;
 
     private void Awake()
     {
