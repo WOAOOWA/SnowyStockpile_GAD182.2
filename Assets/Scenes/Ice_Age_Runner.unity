@@ -7582,6 +7582,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 176686062216028987, guid: ee409c4aef382754db5e8f31d8614719, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 376
+      objectReference: {fileID: 0}
     - target: {fileID: 4305344429032530892, guid: ee409c4aef382754db5e8f31d8614719, type: 3}
       propertyPath: m_Name
       value: Canvas
